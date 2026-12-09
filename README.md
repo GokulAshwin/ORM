@@ -32,10 +32,41 @@ Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
 
-
+~~~
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicle List</title>
+</head>
+<body>
+    <h1>Vehicle List</h1>
+    <table border="1">
+        <tr>
+            <th>Vehicle ID</th>
+            <th>Make</th>
+            <th>Model</th>
+            <th>Year</th>
+            <th>Color</th>
+            <th>License Plate</th>
+        </tr>
+        {% for vehicle in vehicles %}
+        <tr>
+            <td>{{ vehicle.vehicle_id }}</td>
+            <td>{{ vehicle.make }}</td>
+            <td>{{ vehicle.model }}</td>
+            <td>{{ vehicle.year }}</td>
+            <td>{{ vehicle.color }}</td>
+            <td>{{ vehicle.license_plate }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
+~~~
 
 ## OUTPUT
 
+<img width="677" height="455" alt="image" src="https://github.com/user-attachments/assets/77b97e76-ed2f-44f2-a3e3-4fd3a9552fb5" />
 
 
 ## RESULT
